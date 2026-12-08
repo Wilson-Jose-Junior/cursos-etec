@@ -4,6 +4,7 @@
 import { useState } from 'react'
 import Cursos from './pages/cursos'
 import Matriculas from './pages/matriculas'
+import Tabela from './pages/tabela'
 
 function App() {
   const [pagina, setPagina] = useState('inicio')
@@ -11,13 +12,13 @@ function App() {
   return (
     <div className="min-h-screen bg-gray-100">
 
-      <h1 className="bg-white p-6 text-4xl font-bold text-blue-900 shadow">
+      <h1 className="bg-white p-6 text-4xl font-bold text-black-900 shadow">
         Sistema de Cursos e Matrículas
       </h1>
 
       <div className="flex flex-col md:flex-row">
 
-        <aside className="w-full bg-blue-900 p-6 text-white md:min-h-screen md:w-64">
+        <aside className="w-full bg-linear-to-r from-purple-500 to-blue-300 p-6 text-white md:min-h-screen md:w-64">
 
           <h2 className="mb-6 font-bold">
             MENU PRINCIPAL
@@ -25,23 +26,30 @@ function App() {
 
           <button
             onClick={() => setPagina('inicio')}
-            className="mb-4 block w-full rounded p-2 text-left hover:bg-blue-700"
+            className="mb-4 block w-full rounded p-2 text-left hover:bg-blue-500"
           >
             ⌂ Início
           </button>
 
           <button
             onClick={() => setPagina('cursos')}
-            className="mb-4 block w-full rounded p-2 text-left hover:bg-blue-700"
+            className="mb-4 block w-full rounded p-2 text-left hover:bg-blue-500"
           >
             ▤ Cursos
           </button>
 
           <button
             onClick={() => setPagina('matriculas')}
-            className="block w-full rounded p-2 text-left hover:bg-blue-700"
+            className="mb-4 block w-full rounded p-2 text-left hover:bg-blue-500"
           >
             ♙ Matrículas
+          </button>
+
+          <button
+            onClick={() => setPagina('tabela')}
+            className="block w-full rounded p-2 text-left hover:bg-blue-500"
+          >
+            ♙ Tabela de Registros
           </button>
 
         </aside>
@@ -96,6 +104,8 @@ function App() {
 {pagina === 'cursos' && <Cursos />}
 
 {pagina === 'matriculas' && <Matriculas />}
+
+{pagina === 'tabela' && <Tabela/>}
 
         </main>
 

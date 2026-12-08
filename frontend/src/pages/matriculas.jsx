@@ -7,7 +7,6 @@ function Matriculas() {
     nome: '',
     cpf: '',
     email: '',
-    telefone: ''
   })
 
   const [matricula, setMatricula] = useState({
@@ -36,7 +35,7 @@ function Matriculas() {
   return (
     <div className="p-6">
 
-      <h1 className="text-2xl font-bold text-blue-900">
+      <h1 className="text-2xl font-bold text-black">
         Alunos e Matrículas
       </h1>
 
@@ -81,20 +80,6 @@ function Matriculas() {
                 placeholder="000.000.000-00"
                 value={aluno.cpf}
                 onChange={(e) => setAluno({...aluno, cpf: e.target.value})}
-                className="w-full rounded border p-2"
-              />
-            </div>
-
-            <div>
-              <label className="mb-2 block font-medium">
-                Telefone
-              </label>
-
-              <input
-                type="tel"
-                placeholder="(00) 00000-0000"
-                value={aluno.telefone}
-                onChange={(e) => setAluno({...aluno, telefone: e.target.value})}
                 className="w-full rounded border p-2"
               />
             </div>
@@ -168,7 +153,7 @@ function Matriculas() {
 
           <button
             type="submit"
-            className="rounded bg-green-600 px-5 py-2 text-white hover:bg-green-700"
+            className="rounded bg-blue-700 px-5 py-2 text-white hover:bg-green-700"
           >
             Realizar matrícula
           </button>

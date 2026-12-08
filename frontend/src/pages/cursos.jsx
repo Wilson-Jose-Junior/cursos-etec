@@ -31,13 +31,13 @@ function Cursos() {
     })
 
     setMensagem('Dados preenchidos')
-    //Ainda falta conectar ao banco de dados
+    //
   }
 
   return (
     <div className="p-6">
 
-      <h1 className="text-2xl font-bold text-blue-900">
+      <h1 className="text-2xl font-bold text-black">
         Gerenciamento de Cursos
       </h1>
 
