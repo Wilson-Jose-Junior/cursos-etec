@@ -7,7 +7,7 @@ const{
     alterarAluno,
     excluirAluno
 
-} = require("../controllers/alunoController")
+} = require("../controllers/alunosController")
 
 const router = express.Router();
 
