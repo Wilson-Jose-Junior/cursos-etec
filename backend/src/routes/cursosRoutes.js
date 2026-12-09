@@ -5,7 +5,7 @@ const {
     cadastrarCurso,
     alterarCurso,
     excluirCursos
-} = require("../controllers/cursoController")
+} = require("../controllers/cursosController")
 
 const router = express.Router();
 
