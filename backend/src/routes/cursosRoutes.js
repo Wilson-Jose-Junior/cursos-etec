@@ -16,3 +16,5 @@ router.post("/", cadastrarCurso);
 router.put("/:id", alterarCurso);
 
 router.delete("/:id", excluirCursos)
+
+module.exports = router;
